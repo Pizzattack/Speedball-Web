@@ -12,6 +12,7 @@ For copyright reasons, you must provide your own floppy disk image (`.adf`, v1.1
 
 ## How to use
 1. Open the published page (GitHub Pages) in Safari / Chrome.
+https://pizzattack.github.io/Speedball-Web/ 
 2. **Import my ADF…** → choose your file. It is checked, then stored.
 3. **Play.** The built-in help (**?** button) summarizes the controls.
 4. *(Recommended)* Install the app: Safari → Share → **Add to Home Screen**; Chrome/Edge → **Install** button. It then works offline.
