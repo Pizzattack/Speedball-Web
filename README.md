@@ -1,4 +1,4 @@
-# Speedball Player (PWA)
+# Speedball Web (PWA)
 
 Fancy a game of Speedball 1 (Amiga/Atari ST version) locally on a touchscreen, without having to set up an emulator?
 
@@ -6,6 +6,9 @@ This free, ad-free, no-BS project is an installable HTML5 player (PWA) that runs
 
 For copyright reasons, you must provide your own floppy disk image (`.adf`, v1.10a, [cr QTX][v SystemZ v5.0]) from emulation sites such as: [PlanetEmu](https://www.planetemu.net/rom/commodore-amiga-games-adf/speedball-v1-10a-1988-11-02-image-works-cr-qtx-a3)
 
+![Screenshot](./screenshots/screenshot0.png)
+![Screenshot](./screenshots/screenshot1.png)
+![Screenshot](./screenshots/screenshot2.png)
 
 ## How to use
 1. Open the published page (GitHub Pages) in Safari / Chrome.
