@@ -4,7 +4,7 @@ Fancy a game of Speedball 1 (Amiga/Atari ST version) locally on a touchscreen, w
 
 This free, ad-free, no-BS project is an installable HTML5 player (PWA) that runs an Amiga floppy disk image of *Speedball* inside a small Amiga emulator written in JavaScript (68000 CPU, blitter, copper, Paula, virtual floppy drive). The image is read locally, then stored in your browser. Personal, unofficial project, with no connection to the rights holders.
 
-For copyright reasons, you must provide your own floppy disk image (`.adf`, v1.10a, [cr QTX][v SystemZ v5.0]) from emulation sites such as: https://www.planetemu.net/rom/commodore-amiga-games-adf/speedball-v1-10a-1988-11-02-image-works-cr-qtx-a3
+For copyright reasons, you must provide your own floppy disk image (`.adf`, v1.10a, [cr QTX][v SystemZ v5.0]) from emulation sites such as: [PlanetEmu](https://www.planetemu.net/rom/commodore-amiga-games-adf/speedball-v1-10a-1988-11-02-image-works-cr-qtx-a3)
 
 
 ## How to use
