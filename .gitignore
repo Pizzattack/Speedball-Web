@@ -1,0 +1,8 @@
+# Ne jamais versionner de données de jeu
+*.adf
+*.ADF
+*.dms
+*.lha
+*.zip
+node_modules/
+.DS_Store
