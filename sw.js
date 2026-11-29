@@ -1,10 +1,10 @@
 'use strict';
 /* Service worker : met l'application en cache pour un usage hors-ligne.
    >>> Pour publier une mise à jour : change CACHE_VERSION (ex. 'v2'), puis commit. <<< */
-var CACHE_VERSION = 'v1';
+var CACHE_VERSION = 'v2';
 var CACHE = 'speedball-pwa-' + CACHE_VERSION;
 var FILES = ['./', 'index.html', 'main.js', 'amiga.js', 'm68k.js', 'adfload.js', 'pixi.min.js', 'manifest.webmanifest',
-             'favicon.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
+             'favicon.png', 'favicon.ico', 'favicon-16.png', 'favicon-32.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', function (e) {
   // pas de skipWaiting : une nouvelle version s'applique au prochain lancement, sans interrompre une partie en cours
